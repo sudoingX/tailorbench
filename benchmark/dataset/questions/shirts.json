@@ -1,0 +1,18 @@
+{
+  "category": "shirts",
+  "version": "0.1",
+  "last_updated": "2025-12-29",
+  "questions": [
+    {
+      "id": "shirt_001_q1",
+      "image": "images/shirts/shirt_001_example.jpg",
+      "element": "collar_type",
+      "difficulty": "basic",
+      "format": "multiple_choice",
+      "question": "What type of collar does this shirt have?",
+      "options": ["Point collar", "Spread collar", "Cutaway collar", "Button-down collar"],
+      "correct_answer": "Spread collar",
+      "explanation": "Spread collars have wider collar points that angle outward, accommodating wider tie knots."
+    }
+  ]
+}

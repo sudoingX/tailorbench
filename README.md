@@ -63,6 +63,9 @@ tailorbench/
 │   │   ├── construction_elements.md
 │   │   ├── difficulty_levels.md
 │   │   └── question_formats.md
+│   ├── dataset/            # Images and questions
+│   │   ├── images/         # Jacket, trouser, shirt images
+│   │   └── questions/      # JSON question files
 │   ├── evaluation/         # How we score
 │   │   └── metrics.md
 │   └── baselines/          # Model results (coming)
@@ -94,7 +97,8 @@ See [`benchmark/evaluation/metrics.md`](benchmark/evaluation/metrics.md) for ful
 - [x] Taxonomy defined (50+ construction elements)
 - [x] Evaluation framework (weighted scoring, 7 question formats)
 - [x] Gap analysis documented
-- [ ] Dataset v0.1 (in progress)
+- [x] Dataset structure ready (images + JSON questions)
+- [ ] Dataset v0.1 population (in progress)
 - [ ] Baseline testing (GPT-4V, Gemini, Claude)
 - [ ] Public leaderboard
 

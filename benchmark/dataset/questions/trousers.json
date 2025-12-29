@@ -1,0 +1,18 @@
+{
+  "category": "trousers",
+  "version": "0.1",
+  "last_updated": "2025-12-29",
+  "questions": [
+    {
+      "id": "trouser_001_q1",
+      "image": "images/trousers/trouser_001_example.jpg",
+      "element": "pleat_type",
+      "difficulty": "basic",
+      "format": "multiple_choice",
+      "question": "What type of pleat does this trouser have?",
+      "options": ["Flat front (no pleats)", "Single pleat", "Double pleat"],
+      "correct_answer": "Flat front (no pleats)",
+      "explanation": "Flat front trousers have no pleats, creating a clean, modern silhouette."
+    }
+  ]
+}

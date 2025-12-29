@@ -1,0 +1,18 @@
+{
+  "category": "jackets",
+  "version": "0.1",
+  "last_updated": "2025-12-29",
+  "questions": [
+    {
+      "id": "jacket_001_q1",
+      "image": "images/jackets/jacket_001_example.jpg",
+      "element": "lapel_type",
+      "difficulty": "basic",
+      "format": "multiple_choice",
+      "question": "What type of lapel is shown in this jacket?",
+      "options": ["Peak lapel", "Notch lapel", "Shawl lapel", "Mandarin collar"],
+      "correct_answer": "Peak lapel",
+      "explanation": "Peak lapels point upward toward the shoulders. Common in formal and double-breasted jackets."
+    }
+  ]
+}
